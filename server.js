@@ -370,7 +370,6 @@ app.get("/api/comments/:videoId", async (req, res) => {
 
 
 
-// app.listen(3002, () => console.log("Server is running on port 3002"));
 
 
 const PORT = process.env.PORT || 3002;
