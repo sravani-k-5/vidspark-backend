@@ -1,5 +1,5 @@
 const express = require("express");
-require("dotenv").config()
+require("dotenv").config();
 const app = express();
 const multer = require("multer");
 const cors = require("cors");
@@ -370,6 +370,8 @@ app.get("/api/comments/:videoId", async (req, res) => {
 
 
 
-app.listen(3002, () => console.log("Server is running on port 3002"));
+// app.listen(3002, () => console.log("Server is running on port 3002"));
 
 
+const PORT = process.env.PORT || 3002;
+app.listen(PORT, () => console.log(`Server is running on port ${PORT}`));

@@ -1,2 +1,9 @@
-node_modules/
+node_modules
 .env
+test-s3.js
+test-mongo.js
+list-s3.js
+count.js
+recover.js
+fixtitles.js
+fixcategories.js
